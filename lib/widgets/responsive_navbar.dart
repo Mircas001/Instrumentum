@@ -56,6 +56,8 @@ class ResponsiveNavBar extends StatelessWidget {
         return Icon(selected ? Icons.home : Icons.home_outlined);
       case AppRoute.clefs:
         return Icon(selected ? Icons.music_note : Icons.music_note_outlined);
+      case AppRoute.license:  
+        return Icon(selected ? Icons.balance : Icons.balance_outlined);
     }
   }
 
@@ -63,6 +65,7 @@ class ResponsiveNavBar extends StatelessWidget {
     switch (route) {
       case AppRoute.home: return 'Home';
       case AppRoute.clefs: return 'Clefs';
+      case AppRoute.license: return 'License';
     }
   }
 }
