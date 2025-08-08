@@ -51,7 +51,11 @@ class BorderContainer extends StatelessWidget {
         borderRadius: BorderRadius.circular(8.0),
       ),
       padding: const EdgeInsets.all(16.0),
-      child: child,
+      child: IntrinsicHeight(
+        child: IntrinsicHeight(
+          child: child
+        ),
+      ),
     );
-  }
+  } 
 }
