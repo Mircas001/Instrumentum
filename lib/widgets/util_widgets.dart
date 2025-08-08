@@ -33,3 +33,25 @@ class MainScaffold extends StatelessWidget {
     );
   }
 }
+
+class BorderContainer extends StatelessWidget {
+  final Widget child;
+
+  const BorderContainer({super.key, required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      constraints: BoxConstraints(
+        maxWidth: MediaQuery.of(context).size.width * 0.8,
+        maxHeight: MediaQuery.of(context).size.height * 0.8
+      ),
+      decoration: BoxDecoration(
+        border: Border.all(color: Colors.grey),
+        borderRadius: BorderRadius.circular(8.0),
+      ),
+      padding: const EdgeInsets.all(16.0),
+      child: child,
+    );
+  }
+}
