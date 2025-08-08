@@ -15,14 +15,21 @@ class HomePage extends StatelessWidget {
         // Center is a layout widget. It takes a single child and positions it
         // in the middle of the parent.
         child: BorderContainer(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: <Widget>[
-              const Text(
-                'Instrumentum',
-                style: TextStyle(fontSize: 50, fontWeight: FontWeight.bold),
-              ),
-            ],
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 800),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: <Widget>[
+                const Text(
+                  'Instrumentum',
+                  style: TextStyle(fontSize: 50, fontWeight: FontWeight.bold),
+                ),
+                const Text(
+                  'Bem-vindo, este site é um agregado de diversas ferramentas gerais, de código aberto e livre, lançado sob a licença AGPL.',
+                  style: TextStyle(fontSize: 20),
+                ),
+              ],
+            ),
           ),
         ),
       ),
