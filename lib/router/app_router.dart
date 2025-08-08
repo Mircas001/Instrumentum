@@ -7,14 +7,16 @@ final router = GoRouter(
     GoRoute(
       path: AppRoute.home.path,
       builder: (context, state) => const HomePage(),
-      routes: [
-/*
-        GoRoute(
-          path: 'something',
-          builder: (context, state) => const foobar(),
-        ),
-        */        // Outras rotas...
-      ],
     ),
+  /*
+    GoRoute(
+      path: '/license',
+      builder: (context, state) => const LicensePage(),
+    ),
+    GoRoute(
+      path: '/clefs',
+      builder: (context, state) => const ClefsPage(),
+    ), 
+*/
   ],
 );
